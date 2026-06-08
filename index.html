@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Two Diseases, One Year &mdash; A 2026 Field Dossier</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ━━━━━━━━━━━━ HERO ━━━━━━━━━━━━ -->
+  <header id="hero">
+    <div class="hero-grid"></div>
+    <div class="hero-inner">
+      <p class="kicker">BI 103 &nbsp;&middot;&nbsp; Infectious Disease Lab &nbsp;&middot;&nbsp; Field Dossier</p>
+      <h1>Two Diseases,<br />One Year</h1>
+      <p class="hero-sub">What it is like, in <strong>2026</strong>, to share a planet with two of humanity's oldest and most persistent infections &mdash; one a parasite, one a pathogen.</p>
+
+      <div class="hero-stage">
+        <canvas id="pathogen-canvas" width="440" height="440"></canvas>
+        <span class="stage-caption">infectious agent &mdash; rotating model</span>
+      </div>
+
+      <p class="scroll-hint">Open the case files &darr;</p>
+    </div>
+  </header>
+
+  <!-- ━━━━━━━━━━━━ PREFACE ━━━━━━━━━━━━ -->
+  <section id="preface">
+    <div class="wrap">
+      <p class="lede">We are living through extraordinary times. COVID-19 reshaped the way the world thinks about contagion, but it arrived into a planet that was <em>already</em> fighting. Tuberculosis and AIDS never left. Malaria never left. While headlines moved on, these diseases kept their steady, quiet toll.</p>
+      <p>This dossier documents two of them as they stand in 2026 &mdash; chosen because, between them, they tell the whole story of how infections reach us. One is a <strong>parasite</strong> carried on the bite of an insect. One is a <strong>pathogen</strong> carried on a cough through the air. Both are ancient. Both are still here. And in both, 2026 is a year of cautious, complicated hope.</p>
+      <p class="byline">Filed 2026 &nbsp;&middot;&nbsp; Oregon State University</p>
+    </div>
+  </section>
+
+  <!-- ━━━━━━━━━━━━ CASE FILE 01: MALARIA ━━━━━━━━━━━━ -->
+  <section id="malaria" class="case case--parasite">
+    <div class="wrap">
+
+      <div class="case-head">
+        <span class="case-no">Case File 01</span>
+        <span class="case-tag tag-parasite">Parasite &middot; Protist</span>
+      </div>
+      <h2>Malaria</h2>
+      <p class="sci"><em>Plasmodium falciparum</em> &mdash; and its relatives <em>P. vivax, P. ovale, P. malariae, P. knowlesi</em></p>
+
+      <p class="case-lede">A single-celled parasite that has killed more human beings across history than any other organism. It does not travel on the wind or in a handshake. It waits inside a mosquito.</p>
+
+      <!-- a / b -->
+      <div class="panel panel-split">
+        <figure class="sketch">
+          <img src="images/mosquito.jpeg" alt="Hand-drawn mosquito" loading="lazy" />
+          <figcaption>The vector. The parasite cannot reach you on its own &mdash; it needs the bite.</figcaption>
+        </figure>
+        <div class="panel-text">
+          <h3><span class="dot">a&ndash;b</span> Name &amp; how it reaches us</h3>
+          <p>Malaria is caused by <em>Plasmodium</em>, a protist (a single-celled eukaryote), not a bacterium or virus. It spreads through the bite of an infected female <strong>Anopheles</strong> mosquito. As she feeds, parasite cells called sporozoites pass from her salivary glands into a person's bloodstream.</p>
+          <p>That is the only common route. Malaria does not pass through coughing, touch, or casual contact &mdash; though it can rarely cross through shared blood or from a pregnant person to their child.</p>
+        </div>
+      </div>
+
+      <!-- c -->
+      <div class="panel panel-split reverse">
+        <figure class="sketch">
+          <img src="images/burst_cell.jpeg" alt="Hand-drawn red blood cells bursting" loading="lazy" />
+          <figcaption>The signature wound: red blood cells rupturing in synchronized waves.</figcaption>
+        </figure>
+        <div class="panel-text">
+          <h3><span class="dot">c</span> What it does to the body</h3>
+          <p>The injected parasites travel first to the liver and multiply silently. Then they pour back into the blood and invade <strong>red blood cells</strong>, replicating inside until the cells burst &mdash; releasing a new wave of parasites to infect more cells.</p>
+          <p>Those synchronized ruptures are why malaria comes in cycles of <strong>fever, chills, and drenching sweats</strong>, alongside anemia, headache, and exhaustion. The deadliest species, <em>P. falciparum</em>, can clog small blood vessels in the brain (cerebral malaria) and trigger organ failure. Untreated, it kills &mdash; most often young children.</p>
+        </div>
+      </div>
+
+      <!-- d : map -->
+      <div class="panel">
+        <h3><span class="dot">d</span> Where it lives</h3>
+        <p>Malaria is a disease of the warm world &mdash; it goes where the <em>Anopheles</em> mosquito can breed. In 2026 the overwhelming majority of cases and deaths are in <strong>sub-Saharan Africa</strong>, with significant burden across South and Southeast Asia, parts of South America, and the Pacific islands.</p>
+        <div class="hotspots">
+          <span class="hot hot-xl">Sub-Saharan Africa <em>~95% of deaths</em></span>
+          <span class="hot hot-l">South &amp; Southeast Asia</span>
+          <span class="hot hot-m">Amazon Basin</span>
+          <span class="hot hot-s">Pacific Islands</span>
+        </div>
+        <p class="note">A 2026 worry: as the climate warms, the zones where mosquitoes can survive are creeping outward and upward into highlands that were once too cold for malaria.</p>
+      </div>
+
+      <!-- e / f -->
+      <div class="panel panel-split">
+        <div class="panel-text">
+          <h3><span class="dot">e</span> Is there a vaccine?</h3>
+          <p><strong>Yes &mdash; and that is new.</strong> For most of human history there was none. But <strong>RTS,S (Mosquirix)</strong> and the newer, more effective <strong>R21/Matrix-M</strong> are now rolling out across African countries. R21 reaches roughly 75% protection in seasonal use &mdash; the first vaccines ever to work against a human parasite.</p>
+          <p>They are a breakthrough, not a cure-all: protection fades over time and needs boosters. The vaccine is a powerful new tool layered on top of bed nets and spraying &mdash; not a replacement for them.</p>
+        </div>
+        <figure class="sketch">
+          <img src="images/vaccine.jpeg" alt="Hand-drawn vaccine syringe" loading="lazy" />
+          <figcaption>2026's quiet milestone: a working malaria vaccine, finally.</figcaption>
+        </figure>
+      </div>
+
+      <div class="panel panel-split reverse">
+        <figure class="sketch">
+          <img src="images/medicinebottle.jpeg" alt="Hand-drawn medicine bottle" loading="lazy" />
+          <figcaption>Frontline cure: artemisinin-based combination therapy.</figcaption>
+        </figure>
+        <div class="panel-text">
+          <h3><span class="dot">f</span> Treatment</h3>
+          <p>Malaria is curable when caught early. The frontline drugs are <strong>artemisinin-based combination therapies (ACTs)</strong>; severe cases are treated with intravenous <strong>artesunate</strong> in a hospital. Prevention layers on top: insecticide-treated bed nets, indoor spraying, and preventive medicine for travelers and pregnant people.</p>
+          <p>The shadow over all of it in 2026 is <strong>drug resistance</strong> &mdash; strains that shrug off artemisinin are spreading, a slow-motion emergency that keeps researchers up at night.</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ━━━━━━━━━━━━ CASE FILE 02: TUBERCULOSIS ━━━━━━━━━━━━ -->
+  <section id="tb" class="case case--pathogen">
+    <div class="wrap">
+
+      <div class="case-head">
+        <span class="case-no">Case File 02</span>
+        <span class="case-tag tag-pathogen">Pathogen &middot; Bacterium</span>
+      </div>
+      <h2>Tuberculosis</h2>
+      <p class="sci"><em>Mycobacterium tuberculosis</em></p>
+
+      <p class="case-lede">The old killer. Once called "consumption," it has stalked humanity for thousands of years &mdash; and in 2026 it has reclaimed its title as the world's deadliest single infectious agent.</p>
+
+      <!-- a / b -->
+      <div class="panel panel-split">
+        <figure class="sketch">
+          <img src="images/bacteria.jpeg" alt="Hand-drawn rod-shaped bacteria" loading="lazy" />
+          <figcaption>The agent: a tough, rod-shaped bacterium with a waxy, armored coat.</figcaption>
+        </figure>
+        <div class="panel-text">
+          <h3><span class="dot">a&ndash;b</span> Name &amp; how it reaches us</h3>
+          <p>Tuberculosis is caused by the bacterium <em>Mycobacterium tuberculosis</em> &mdash; a rod-shaped microbe wrapped in a waxy coat that makes it stubbornly hard to kill.</p>
+          <p>It spreads through the <strong>air</strong>. When someone with active TB coughs, sneezes, or even speaks, they release tiny droplets carrying the bacteria. Anyone nearby who breathes them in can be infected. It usually takes prolonged, close contact &mdash; which is why TB thrives in crowded, poorly ventilated spaces.</p>
+        </div>
+      </div>
+
+      <!-- c -->
+      <div class="panel panel-split reverse">
+        <figure class="sketch">
+          <img src="images/lungs.jpeg" alt="Hand-drawn lungs" loading="lazy" />
+          <figcaption>Ground zero: the lungs, where the bacteria build walled-off nodules.</figcaption>
+        </figure>
+        <div class="panel-text">
+          <h3><span class="dot">c</span> What it does to the body</h3>
+          <p>TB settles first in the <strong>lungs</strong>. The immune system often walls the bacteria off inside tiny nodules called tubercles &mdash; a standoff that can last for years. This is <strong>latent TB</strong>: no symptoms, not contagious, but not gone.</p>
+          <p>If the immune system weakens, the bacteria break out into <strong>active TB</strong>: a chronic cough (sometimes bloody), chest pain, fever, night sweats, and steady weight loss &mdash; the "wasting" that gave it the old name <em>consumption</em>. It can also spread beyond the lungs to bone, brain, and other organs.</p>
+        </div>
+      </div>
+
+      <!-- d -->
+      <div class="panel">
+        <h3><span class="dot">d</span> Where it lives</h3>
+        <p>TB is everywhere, but unevenly. Astonishingly, around <strong>a quarter of all people alive</strong> carry the latent bacteria. Active disease and death, though, concentrate heavily in <strong>Southeast Asia, Africa, and the Western Pacific</strong>.</p>
+        <div class="hotspots">
+          <span class="hot hot-xl">India &amp; Southeast Asia <em>highest burden</em></span>
+          <span class="hot hot-l">Sub-Saharan Africa</span>
+          <span class="hot hot-m">Western Pacific</span>
+          <span class="hot hot-s">Eastern Europe</span>
+        </div>
+        <p class="note">A 2026 reckoning: COVID-19 disrupted TB testing and treatment worldwide, deaths rose, and TB pushed past COVID again to become the top infectious killer. Programs are only now recovering.</p>
+      </div>
+
+      <!-- e / f -->
+      <div class="panel panel-split">
+        <div class="panel-text">
+          <h3><span class="dot">e</span> Is there a vaccine?</h3>
+          <p><strong>Yes, but it is over a century old and only half-works.</strong> The <strong>BCG vaccine</strong> dates to the 1920s. It does a good job protecting infants and young children from the most severe, deadly forms of TB &mdash; but it gives unreliable protection against the common adult lung disease that drives most spread.</p>
+          <p>The hopeful note of 2026: a genuinely new candidate, <strong>M72/AS01<sub>E</sub></strong>, is in large late-stage trials &mdash; the first serious shot at a better TB vaccine in a hundred years.</p>
+        </div>
+        <figure class="sketch">
+          <img src="images/vaccine.jpeg" alt="Hand-drawn vaccine syringe" loading="lazy" />
+          <figcaption>BCG: a 100-year-old shield, and a new one finally on the horizon.</figcaption>
+        </figure>
+      </div>
+
+      <div class="panel panel-split reverse">
+        <figure class="sketch">
+          <img src="images/medicinebottle.jpeg" alt="Hand-drawn medicine bottle" loading="lazy" />
+          <figcaption>The cure exists &mdash; but it is measured in months, not days.</figcaption>
+        </figure>
+        <div class="panel-text">
+          <h3><span class="dot">f</span> Treatment</h3>
+          <p>TB is curable with <strong>antibiotics</strong> &mdash; but the treatment is long and demanding: a combination of drugs (isoniazid, rifampin, pyrazinamide, ethambutol) taken faithfully for <strong>six months or more</strong>. Stopping early is how resistance is born.</p>
+          <p>And resistance has arrived. <strong>Drug-resistant TB (MDR- and XDR-TB)</strong> shrugs off the standard drugs and once meant years of grueling treatment. The bright spot of 2026: shorter, all-oral regimens like <strong>BPaL</strong> (bedaquiline, pretomanid, linezolid) now cure many resistant cases in about six months.</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ━━━━━━━━━━━━ AT A GLANCE ━━━━━━━━━━━━ -->
+  <section id="compare">
+    <div class="wrap">
+      <h2 class="center">Side by Side</h2>
+      <div class="table-scroll">
+        <table class="compare-table">
+          <thead>
+            <tr>
+              <th></th>
+              <th class="col-parasite">Malaria <span>parasite</span></th>
+              <th class="col-pathogen">Tuberculosis <span>pathogen</span></th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><th>Agent</th><td><em>Plasmodium falciparum</em> (protist)</td><td><em>Mycobacterium tuberculosis</em> (bacterium)</td></tr>
+            <tr><th>Spreads by</th><td>Bite of an <em>Anopheles</em> mosquito</td><td>Airborne droplets from a cough</td></tr>
+            <tr><th>Attacks</th><td>Red blood cells &rarr; cyclic fevers, anemia</td><td>Lungs &rarr; chronic cough, wasting</td></tr>
+            <tr><th>Mostly found</th><td>Sub-Saharan Africa, tropics</td><td>Southeast Asia, Africa, W. Pacific</td></tr>
+            <tr><th>Vaccine</th><td>New &amp; partial (R21, RTS,S)</td><td>Old &amp; partial (BCG); new one in trials</td></tr>
+            <tr><th>Treatment</th><td>ACTs / artesunate</td><td>6+ months of antibiotics</td></tr>
+            <tr><th>2026 shadow</th><td>Drug resistance, warming climate</td><td>Drug-resistant strains, post-COVID rebound</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- ━━━━━━━━━━━━ CLOSING ━━━━━━━━━━━━ -->
+  <section id="closing">
+    <div class="wrap">
+      <h2>Looking back in ten years</h2>
+      <p>If this dossier is reopened in 2036, what will have changed? The honest answer is: hopefully a great deal. For the first time, malaria has real vaccines and TB has a serious new one in the pipeline. The tools are better than they have ever been.</p>
+      <p>But both diseases are also pressing back &mdash; resistant to our drugs, expanding with our changing climate, and quick to surge the moment the world's attention drifts elsewhere. What it is like to live in 2026 is to hold those two truths at once: <strong>we have never been better equipped, and the fight is far from over.</strong></p>
+      <p class="signoff">&mdash; end of dossier &mdash;</p>
+    </div>
+  </section>
+
+  <footer>
+    <p>BI 103 &nbsp;&middot;&nbsp; Infectious Disease Media Lab &nbsp;&middot;&nbsp; 2026 &nbsp;&middot;&nbsp; Oregon State University</p>
+    <p class="footer-note">Illustrations hand-drawn for this piece. Press <kbd>Space</kbd> for a swarm.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
